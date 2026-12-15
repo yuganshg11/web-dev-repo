@@ -19,6 +19,7 @@ This repository contains my work for the Programming for Web Development - I lab
 | P11 | Newspaper-style three-column layout with CSS Grid |
 | P12 | Portfolio projects grid with advanced CSS Grid |
 | P13 | Choosing between Flexbox and Grid |
+| P14 | Responsive portfolio page and Lighthouse mobile audit |
 
 Each program has its own folder. The HTML and CSS files are kept separate wherever a webpage is part of the exercise.
 
