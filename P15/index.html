@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A small animated portfolio card made with HTML and CSS.">
+    <title>P15 - Animated Portfolio Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <a class="site-name" href="#">Yugansh's Portfolio</a>
+        <span class="practical-label">Web Development Practical - P15</span>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p class="small-heading">A LITTLE INTRODUCTION</p>
+            <h1>One card, a few CSS animations.</h1>
+            <p>This is a simple portfolio card made with HTML and CSS. Move the pointer over it or use the keyboard to see the effects.</p>
+        </section>
+
+        <section class="card-area" aria-label="Portfolio card">
+            <article class="portfolio-card" tabindex="0">
+                <div class="card-top">
+                    <span class="tag">STUDENT PORTFOLIO</span>
+                    <span class="card-mark" aria-hidden="true">YG</span>
+                </div>
+
+                <div class="card-content">
+                    <p class="small-heading">HELLO, I'M</p>
+                    <h2>Yugansh Gupta</h2>
+                    <p class="role">Web Development Student</p>
+                    <p class="description">I'm learning to build websites and enjoy working with HTML, CSS and JavaScript. I like keeping my designs simple and easy to use.</p>
+
+                    <div class="skills">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a class="card-link" href="mailto:yuggupta1990@gmail.com">
+                        Get in touch <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <div class="card-footer">
+                    <span>Learning by building</span>
+                    <span>2026</span>
+                </div>
+            </article>
+        </section>
+
+        <section class="note">
+            <h2>What this practical covers</h2>
+            <p>The card uses CSS transitions for its hover and focus effects, a keyframe animation when it first appears, and a reduced-motion rule for visitors who prefer less movement.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made as part of my web development lab work.</p>
+    </footer>
+</body>
+</html>
