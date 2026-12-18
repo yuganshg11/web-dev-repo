@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A small page demonstrating useful JavaScript string functions.">
+    <title>P16 - JavaScript String Functions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-name" href="#">My Web Dev Practicals</a>
+        <span>P16 · JavaScript</span>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p class="eyebrow">PRACTICAL 16</p>
+            <h1>Working with strings</h1>
+            <p>A few small JavaScript functions can make text easier to read and use. Try the examples below and see what each function returns.</p>
+        </section>
+
+        <section class="tool-list" aria-label="String function examples">
+            <article class="tool-card">
+                <div class="tool-heading">
+                    <span class="number">01</span>
+                    <div>
+                        <h2>Format a name</h2>
+                        <p>Remove extra spaces and make each name start with a capital letter.</p>
+                    </div>
+                </div>
+                <label for="nameInput">Enter a name</label>
+                <div class="input-row">
+                    <input id="nameInput" type="text" value="  yUGANSH   gUPTA  " placeholder="e.g. john doe">
+                    <button type="button" id="nameButton">Format</button>
+                </div>
+                <p class="result" id="nameResult" aria-live="polite">Your formatted name will appear here.</p>
+            </article>
+
+            <article class="tool-card">
+                <div class="tool-heading">
+                    <span class="number">02</span>
+                    <div>
+                        <h2>Create a URL slug</h2>
+                        <p>Turn a title into a simple, URL-friendly version.</p>
+                    </div>
+                </div>
+                <label for="slugInput">Enter a page title</label>
+                <div class="input-row">
+                    <input id="slugInput" type="text" value="My First Web Development Project!" placeholder="e.g. My New Project">
+                    <button type="button" id="slugButton">Make slug</button>
+                </div>
+                <p class="result" id="slugResult" aria-live="polite">Your slug will appear here.</p>
+            </article>
+
+            <article class="tool-card">
+                <div class="tool-heading">
+                    <span class="number">03</span>
+                    <div>
+                        <h2>Truncate text</h2>
+                        <p>Shorten a sentence and add dots when it goes over the limit.</p>
+                    </div>
+                </div>
+                <label for="textInput">Enter some text</label>
+                <textarea id="textInput" rows="3">Learning JavaScript string methods is useful when building websites.</textarea>
+                <div class="input-row limit-row">
+                    <label for="limitInput">Maximum characters</label>
+                    <input id="limitInput" type="number" min="1" max="200" value="35">
+                    <button type="button" id="truncateButton">Shorten</button>
+                </div>
+                <p class="result" id="truncateResult" aria-live="polite">Your shortened text will appear here.</p>
+            </article>
+
+            <article class="tool-card">
+                <div class="tool-heading">
+                    <span class="number">04</span>
+                    <div>
+                        <h2>Mask an email address</h2>
+                        <p>Show the first character and domain while hiding most of the username.</p>
+                    </div>
+                </div>
+                <label for="emailInput">Enter an email address</label>
+                <div class="input-row">
+                    <input id="emailInput" type="email" value="yugansh@example.com" placeholder="name@example.com">
+                    <button type="button" id="emailButton">Mask email</button>
+                </div>
+                <p class="result" id="emailResult" aria-live="polite">Your masked email will appear here.</p>
+            </article>
+        </section>
+
+        <p class="page-note">These examples use JavaScript string methods, regular expressions and template literals.</p>
+    </main>
+
+    <footer>
+        <p>Web Development Lab · P16</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
