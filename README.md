@@ -21,6 +21,7 @@ This repository contains my work for the Programming for Web Development - I lab
 | P13 | Choosing between Flexbox and Grid |
 | P14 | Responsive portfolio page and Lighthouse mobile audit |
 | P15 | Animated portfolio card with CSS transitions and keyframes |
+| P16 | JavaScript string functions for formatting, slugs, truncation and email masking |
 
 Each program has its own folder. The HTML and CSS files are kept separate wherever a webpage is part of the exercise.
 
