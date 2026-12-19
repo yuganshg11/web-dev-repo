@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A portfolio page demonstrating JavaScript array methods.">
+    <title>P17 - Portfolio Data Array</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-name" href="#">My Web Dev Practicals</a>
+        <span>P17 · JavaScript Arrays</span>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p class="eyebrow">PRACTICAL 17</p>
+            <h1>My project portfolio</h1>
+            <p>This page uses a JavaScript array to keep project details in one place. The buttons show how array methods can be used to work with the data.</p>
+        </section>
+
+        <section class="summary" aria-label="Portfolio summary">
+            <div class="summary-card">
+                <span class="summary-label">Total projects</span>
+                <strong id="totalProjects">0</strong>
+            </div>
+            <div class="summary-card">
+                <span class="summary-label">Completed projects</span>
+                <strong id="completedProjects">0</strong>
+            </div>
+            <div class="summary-card">
+                <span class="summary-label">Total likes</span>
+                <strong id="totalLikes">0</strong>
+            </div>
+        </section>
+
+        <section class="projects-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PROJECTS</p>
+                    <h2>Selected work</h2>
+                </div>
+                <div class="actions">
+                    <button type="button" class="active" id="allButton">All projects</button>
+                    <button type="button" id="completedButton">Completed</button>
+                    <button type="button" id="popularButton">Popular</button>
+                </div>
+            </div>
+
+            <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+        </section>
+
+        <section class="code-note">
+            <h2>What is happening here?</h2>
+            <p>The project details are stored as objects inside an array. JavaScript uses <strong>map()</strong> to get project names, <strong>filter()</strong> to find selected projects, and <strong>reduce()</strong> to calculate the total likes. The spread operator is used when making a copy of the array.</p>
+            <p class="small-note">The original project list is kept unchanged when the page filters or sorts the projects.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Web Development Lab · P17</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
